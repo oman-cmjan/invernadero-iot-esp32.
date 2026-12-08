@@ -6,7 +6,7 @@ Sistema que mide las condiciones de un cultivo, riega de forma automática cuand
 - **Autor:** Omar de Jesus Navarro Elizondo
 - **Video de sustentación:** (https://drive.google.com/file/d/1HIOYDQoceITwqbq1HOL6OXCj7sWNZZi5/view?usp=sharing)
 - **Simulación en Wokwi:** (https://wokwi.com/projects/482730888266890241)
-- **Propuesta del proyecto:** [docs/Propuesta Proyecto Final IoT.pdf](docs/)
+- - **Propuesta del proyecto:** [Descargar propuesta (Word)](docs/proyecto.docx)
 
 ## ¿Qué hace?
 
@@ -30,7 +30,7 @@ Sistema que mide las condiciones de un cultivo, riega de forma automática cuand
 | Módulo relé de 1 canal 5 V | Conmuta la bomba (salida) | GPIO 26 |
 | Bomba de agua 3-6 V | Actuador de riego | Por COM/NO del relé |
 
-> **Nota sobre el simulador:** la práctica se realizó en Wokwi por indicación del profesor. Como Wokwi no tiene sensor de humedad de suelo, se simula con un **potenciómetro**, y la bomba se representa con un **LED con resistencia de 220 Ω** conectado al relé. El DHT22 sustituye al DHT11 porque es el que simula Wokwi.
+> **Nota sobre el simulador:** la práctica se realizó en Wokwi  Como Wokwi no tiene sensor de humedad de suelo, se simula con un **potenciómetro**, y la bomba se representa con un **LED con resistencia de 220 Ω** conectado al relé. El DHT22 sustituye al DHT11 porque es el que simula Wokwi.
 
 ### Conexiones
 
