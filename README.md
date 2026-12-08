@@ -6,7 +6,7 @@ Sistema que mide las condiciones de un cultivo, riega de forma automática cuand
 - **Autor:** Omar de Jesus Navarro Elizondo
 - **Video de sustentación:** (https://drive.google.com/file/d/1HIOYDQoceITwqbq1HOL6OXCj7sWNZZi5/view?usp=sharing)
 - **Simulación en Wokwi:** (https://wokwi.com/projects/482730888266890241)
-- - **Propuesta del proyecto:** [Descargar propuesta (Word)](docs/proyecto.docx)
+- - **Propuesta del proyecto:** [Descargar propuesta (Word)](proyecto.docx)
 
 ## ¿Qué hace?
 
